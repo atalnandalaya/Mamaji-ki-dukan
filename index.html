@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Mamaji Ki Dukan</title>
+  <meta name="description" content="Office & Home Furniture for Agar and Beyond. Serving since 2021. Bulk order friendly.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>(function(){try{if(localStorage.getItem('mkd-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <!-- ── Interactive Hero Section ──────────────────────────────── -->
+    <section class="hero-section">
+      <div class="hero-frame" id="hero-frame">
+        <div class="hero-visual-stage" id="hero-visual-stage">
+          <img src="images/hero-desk.jpg" alt="Walnut office desk, dark executive chair, and grey visitor sofa in minimalist showroom" class="hero-bg" id="hero-bg" width="1204" height="903">
+
+          <!-- Interactive Clickable Hotspots on Desk, Chair & Sofa -->
+          <div class="hero-hotspots-layer" id="hero-hotspots-layer" aria-label="Interactive furniture spots in room">
+            <button type="button" class="hero-pin" data-spot="desk" data-nx="0.565" data-ny="0.650" aria-label="Inspect Walnut Executive Desk">
+              <span class="hero-pin-dot">1</span>
+              <span class="hero-pin-label">Walnut Desk</span>
+            </button>
+            <button type="button" class="hero-pin" data-spot="chair" data-nx="0.710" data-ny="0.585" aria-label="Inspect Executive Office Chair">
+              <span class="hero-pin-dot">2</span>
+              <span class="hero-pin-label">Office Chair</span>
+            </button>
+            <button type="button" class="hero-pin" data-spot="sofa" data-nx="0.750" data-ny="0.785" aria-label="Inspect Visitor Lounge Sofa">
+              <span class="hero-pin-dot">3</span>
+              <span class="hero-pin-label">Visitor Sofa</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <h1 class="hero-title tx-hero-split">OFFICE &amp; HOME FURNITURE FOR AGAR AND BEYOND</h1>
+          <p class="hero-sub">Serving since 2021. Bulk order friendly. Tap any piece in the room to explore.</p>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn-navy js-scramble">Get a Bulk Quote</a>
+            <a href="https://api.whatsapp.com/send?phone=917772887563" class="btn-outline-navy js-scramble" target="_blank" rel="noopener">WhatsApp Us</a>
+          </div>
+
+          <!-- Quick Piece Selector Chips -->
+          <div class="hero-quick-chips" role="group" aria-label="Inspect furniture pieces">
+            <button type="button" class="hero-chip-btn" data-spot="desk">1. Walnut Desk</button>
+            <button type="button" class="hero-chip-btn" data-spot="chair">2. Office Chair</button>
+            <button type="button" class="hero-chip-btn" data-spot="sofa">3. Visitor Sofa</button>
+          </div>
+
+          <!-- Interactive Piece Popover Card (badge-based so no photo duplicates Catalogue) -->
+          <div class="hero-inspect-card" id="hero-inspect-card" role="region" aria-live="polite">
+            <div class="hero-inspect-badge" id="hero-inspect-badge" aria-hidden="true">01</div>
+            <div>
+              <div class="hero-inspect-top">
+                <span class="hero-inspect-ref" id="hero-inspect-ref"></span>
+                <button type="button" class="hero-inspect-close" id="hero-inspect-close" aria-label="Close highlight">&times;</button>
+              </div>
+              <h3 class="hero-inspect-title" id="hero-inspect-title"></h3>
+              <p class="hero-inspect-desc" id="hero-inspect-desc"></p>
+              <div class="hero-inspect-actions">
+                <a href="#catalogue" class="btn-navy" id="hero-inspect-primary"></a>
+                <a href="contact.html" class="btn-outline-navy">Request Quote</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Trust Strip ───────────────────────────────────────────── -->
+    <section class="trust-strip" aria-label="Business highlights">
+      <div class="trust-strip-inner wix-reveal">
+        <a href="about-us.html">SINCE 2021</a>
+        <span class="trust-sep" aria-hidden="true">|</span>
+        <a href="contact.html">~60 KM DELIVERY</a>
+        <span class="trust-sep" aria-hidden="true">|</span>
+        <a href="#catalogue">BULK-ORDER FRIENDLY</a>
+      </div>
+    </section>
+
+    <!-- ── Catalogue Section ─────────────────────────────────────── -->
+    <section class="catalogue-section" id="catalogue">
+      <div class="container">
+        <div class="catalogue-layout">
+          <aside class="catalogue-sidebar wix-reveal" aria-label="Catalogue filters">
+            <h2 class="catalogue-heading">CATALOGUE</h2>
+
+            <div class="filter-group">
+              <p class="filter-group-title">SELECT CATEGORY</p>
+              <ul class="filter-list">
+                <li><button type="button" class="filter-btn" data-filter-type="category" data-filter-val="OFFICE">OFFICE</button></li>
+                <li><button type="button" class="filter-btn" data-filter-type="category" data-filter-val="BEDS &amp; SOFAS">BEDS &amp; SOFAS</button></li>
+                <li><button type="button" class="filter-btn" data-filter-type="category" data-filter-val="ALMIRAH">ALMIRAH</button></li>
+                <li><button type="button" class="filter-btn" data-filter-type="category" data-filter-val="CHAIRS">CHAIRS</button></li>
+                <li><button type="button" class="filter-btn" data-filter-type="category" data-filter-val="DINING &amp; HOUSEHOLD">DINING &amp; HOUSEHOLD</button></li>
+                <li><button type="button" class="filter-btn" data-filter-type="category" data-filter-val="KIDS &amp; TOYS">KIDS &amp; TOYS</button></li>
+              </ul>
+            </div>
+
+            <div class="filter-group">
+              <p class="filter-group-title">MATERIAL</p>
+              <ul class="filter-list">
+                <li><button type="button" class="filter-btn" data-filter-type="material" data-filter-val="WOODEN">WOODEN</button></li>
+                <li><button type="button" class="filter-btn" data-filter-type="material" data-filter-val="PLASTIC">PLASTIC</button></li>
+                <li><button type="button" class="filter-btn" data-filter-type="material" data-filter-val="MATTE METAL">MATTE METAL</button></li>
+              </ul>
+            </div>
+          </aside>
+
+          <div class="catalogue-grid" id="catalogue-grid">
+            <button type="button" class="catalogue-card wix-reveal" data-catalogue-id="modern-office-desk" data-category="OFFICE" data-material="WOODEN">
+              <div class="catalogue-card-img-wrap">
+                <img src="images/cat-modern-desk.jpg" alt="Modern Office Desk" loading="lazy" width="266" height="330">
+              </div>
+              <div class="catalogue-card-num">01 /</div>
+              <h5 class="catalogue-card-title">Modern Office Desk</h5>
+              <div class="catalogue-card-ref">REF. 01 / 2026</div>
+              <div class="catalogue-card-cat">OFFICE</div>
+            </button>
+
+            <button type="button" class="catalogue-card wix-reveal" data-catalogue-id="classic-walnut-bed" data-category="BEDS &amp; SOFAS" data-material="WOODEN">
+              <div class="catalogue-card-img-wrap">
+                <img src="images/cat-walnut-bed.jpg" alt="Classic Walnut Bed" loading="lazy" width="266" height="330">
+              </div>
+              <div class="catalogue-card-num">02 /</div>
+              <h5 class="catalogue-card-title">Classic Walnut Bed</h5>
+              <div class="catalogue-card-ref">REF. 02 / 2026</div>
+              <div class="catalogue-card-cat">BEDS &amp; SOFAS</div>
+            </button>
+
+            <button type="button" class="catalogue-card wix-reveal" data-catalogue-id="slate-grey-chair" data-category="OFFICE" data-material="MATTE METAL">
+              <div class="catalogue-card-img-wrap">
+                <img src="images/cat-slate-chair.jpg" alt="Slate Grey Chair" loading="lazy" width="266" height="330">
+              </div>
+              <div class="catalogue-card-num">03 /</div>
+              <h5 class="catalogue-card-title">Slate Grey Chair</h5>
+              <div class="catalogue-card-ref">REF. 03 / 2026</div>
+              <div class="catalogue-card-cat">OFFICE</div>
+            </button>
+
+            <button type="button" class="catalogue-card wix-reveal" data-catalogue-id="modular-walnut-sofa" data-category="BEDS &amp; SOFAS" data-material="WOODEN">
+              <div class="catalogue-card-img-wrap">
+                <img src="images/cat-modular-sofa.jpg" alt="Modular Sofa Set" loading="lazy" width="266" height="330">
+              </div>
+              <div class="catalogue-card-num">04 /</div>
+              <h5 class="catalogue-card-title">Modular Sofa Set</h5>
+              <div class="catalogue-card-ref">REF. 04 / 2026</div>
+              <div class="catalogue-card-cat">BEDS &amp; SOFAS</div>
+            </button>
+
+            <button type="button" class="catalogue-card wix-reveal" data-catalogue-id="minimal-dining-table" data-category="DINING &amp; HOUSEHOLD" data-material="WOODEN">
+              <div class="catalogue-card-img-wrap">
+                <img src="images/cat-dining-table.jpg" alt="Minimal Dining Table" loading="lazy" width="266" height="330">
+              </div>
+              <div class="catalogue-card-num">05 /</div>
+              <h5 class="catalogue-card-title">Minimal Dining Table</h5>
+              <div class="catalogue-card-ref">REF. 05 / 2026</div>
+              <div class="catalogue-card-cat">DINING &amp; HOUSEHOLD</div>
+            </button>
+
+            <button type="button" class="catalogue-card wix-reveal" data-catalogue-id="walnut-almirah" data-category="ALMIRAH" data-material="WOODEN">
+              <div class="catalogue-card-img-wrap">
+                <img src="images/cat-walnut-almirah.jpg" alt="Walnut Almirah" loading="lazy" width="266" height="330">
+              </div>
+              <div class="catalogue-card-num">06 /</div>
+              <h5 class="catalogue-card-title">Walnut Almirah</h5>
+              <div class="catalogue-card-ref">REF. 06 / 2026</div>
+              <div class="catalogue-card-cat">ALMIRAH</div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Furniture Showcase ────────────────────────────────────── -->
+    <section class="showcase-section">
+      <div class="container">
+        <div class="showcase-header wix-reveal">
+          <h2 class="tx-scrub">Furniture Showcase</h2>
+          <p class="tx-scrub">Explore our premium collection of artisanal furniture, from professional office solutions to refined household pieces, crafted with precision for Agar and beyond.</p>
+        </div>
+
+        <div class="showcase-masonry wix-reveal">
+          <div class="showcase-item" role="button" tabindex="0" aria-label="Gallery item 1">
+            <img src="images/blue-sofa-set-1.jpg" alt="Milano Blue Sofa Set 3+2" loading="lazy">
+          </div>
+          <div class="showcase-item" role="button" tabindex="0" aria-label="Gallery item 2">
+            <img src="images/beige-sofa-2.jpg" alt="Elegance Beige Two-Seater Sofa Front View" loading="lazy">
+          </div>
+          <div class="showcase-item" role="button" tabindex="0" aria-label="Gallery item 3">
+            <img src="images/blue-sofa-set-2.jpg" alt="Milano Blue Sofa Set Side View" loading="lazy">
+          </div>
+          <div class="showcase-item" role="button" tabindex="0" aria-label="Gallery item 4">
+            <img src="images/corner-sofa-set.jpg" alt="Corner Sofa Set with Round Ottoman Table" loading="lazy">
+          </div>
+          <div class="showcase-item" role="button" tabindex="0" aria-label="Gallery item 5">
+            <img src="images/beige-sofa-1.jpg" alt="Elegance Beige Two-Seater Sofa" loading="lazy">
+          </div>
+          <div class="showcase-item" role="button" tabindex="0" aria-label="Gallery item 6">
+            <img src="images/blue-sofa-2seater.jpg" alt="Milano Blue 2-Seater Sofa" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Textura-Style Sticky 3-Step Craft & Space Stage ───────── -->
+    <section class="tx-stage-section" id="furnish-stage" aria-label="Tailored spaces and materials">
+      <div class="container">
+        <div class="tx-stage-header wix-reveal">
+          <span class="tx-eyebrow">INTERACTIVE APPROACH / 01–03</span>
+          <h2 class="tx-scrub">Built Around Your Room, Traffic &amp; Finish</h2>
+        </div>
+
+        <div class="tx-stage-grid">
+          <div class="tx-stage-nav">
+            <div class="tx-stage-rail" aria-hidden="true">
+              <div class="tx-stage-rail-fill" id="tx-stage-rail-fill"></div>
+            </div>
+
+            <div class="tx-stage-steps" id="tx-stage-steps">
+              <button type="button" class="tx-step-btn active" data-step="0" aria-current="step">
+                <span class="tx-step-num">01 /</span>
+                <span class="tx-step-body">
+                  <strong>Home &amp; Family Seating</strong>
+                  <span>Custom cushions, walnut frames &amp; 2-seater, 3+2 or L-shape sofa sets tailored for everyday comfort.</span>
+                </span>
+              </button>
+
+              <button type="button" class="tx-step-btn" data-step="1">
+                <span class="tx-step-num">02 /</span>
+                <span class="tx-step-body">
+                  <strong>Offices, Schools &amp; Clinics</strong>
+                  <span>Coordinated desks, revolving chairs, steel almirahs &amp; waiting-room sofas for institutions and offices.</span>
+                </span>
+              </button>
+
+              <button type="button" class="tx-step-btn" data-step="2">
+                <span class="tx-step-num">03 /</span>
+                <span class="tx-step-body">
+                  <strong>Finishes, Fabrics &amp; Delivery</strong>
+                  <span>Rich walnut grains, blue &amp; beige weaves with scheduled delivery across ~60 km around Agar and pan-India.</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <div class="tx-stage-viewport">
+            <div class="tx-stage-media" id="tx-stage-media">
+              <div class="tx-stage-slide active" data-step="0">
+                <img src="images/liv-modular-sofa.jpg" alt="Liv Modular Sofa with oatmeal fabric cushions and exposed walnut frame" loading="lazy">
+                <div class="tx-stage-caption">
+                  <span>01 / 03 · LIV MODULAR SERIES</span>
+                  <a href="product-detail.html" class="btn-navy js-scramble">Explore Sofa Specs &rarr;</a>
+                </div>
+              </div>
+              <div class="tx-stage-slide" data-step="1">
+                <img src="images/reception-office-sofa.jpg" alt="Structured charcoal commercial three-seater reception sofa with walnut base" loading="lazy">
+                <div class="tx-stage-caption">
+                  <span>02 / 03 · RECEPTION &amp; WORKPLACE</span>
+                  <a href="product-detail.html?sofa=executive-office-sofa" class="btn-navy js-scramble">View Reception Series &rarr;</a>
+                </div>
+              </div>
+              <div class="tx-stage-slide" data-step="2">
+                <img src="images/spec-finishes.jpg" alt="Walnut wood grain boards paired with blue and sand beige sofa upholstery swatches" loading="lazy">
+                <div class="tx-stage-caption">
+                  <span>03 / 03 · TIMBER &amp; FABRIC SWATCHES</span>
+                  <a href="contact.html" class="btn-navy js-scramble">Request Bulk Quote &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Textura-Style Dotted Directory Index ──────────────────── -->
+    <section class="tx-works-section" aria-label="Furniture Collections Directory">
+      <div class="container">
+        <div class="tx-works-head wix-reveal">
+          <span class="tx-eyebrow">COLLECTIONS DIRECTORY</span>
+          <h2 class="tx-scrub">Jump Directly to What You Need</h2>
+        </div>
+
+        <ul class="tx-works-list" id="tx-works-list">
+          <li>
+            <button type="button" class="tx-work-row" data-work-filter="OFFICE">
+              <span class="tx-work-idx">01</span>
+              <span class="tx-work-title">Office Desks, Cabins &amp; Executive Chairs</span>
+              <span class="tx-work-meta">WALNUT &amp; MATTE METAL</span>
+              <span class="tx-work-arrow" aria-hidden="true">&#8599;</span>
+            </button>
+          </li>
+          <li>
+            <a href="product-detail.html" class="tx-work-row">
+              <span class="tx-work-idx">02</span>
+              <span class="tx-work-title">All 7 Sofa Models, Corner Sets &amp; 3+2 Suites</span>
+              <span class="tx-work-meta">CUSTOM FABRICS &amp; SIZES</span>
+              <span class="tx-work-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+          <li>
+            <button type="button" class="tx-work-row" data-work-filter="ALMIRAH">
+              <span class="tx-work-idx">03</span>
+              <span class="tx-work-title">Walnut Wardrobes &amp; Heavy-Duty Steel Almirahs</span>
+              <span class="tx-work-meta">HOME &amp; HOSTEL STORAGE</span>
+              <span class="tx-work-arrow" aria-hidden="true">&#8599;</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="tx-work-row" data-work-filter="BEDS &amp; SOFAS">
+              <span class="tx-work-idx">04</span>
+              <span class="tx-work-title">Solid Walnut Beds &amp; Modular Seating</span>
+              <span class="tx-work-meta">BEDROOM &amp; LIVING</span>
+              <span class="tx-work-arrow" aria-hidden="true">&#8599;</span>
+            </button>
+          </li>
+          <li>
+            <a href="inquiry-services-page.html" class="tx-work-row">
+              <span class="tx-work-idx">05</span>
+              <span class="tx-work-title">Bulk Institutional Supply &amp; Delivery Services</span>
+              <span class="tx-work-meta">SCHOOLS · CLINICS · AGAR (~60 KM)</span>
+              <span class="tx-work-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ── Interior & Living Lookbook Videos ─────────────────────── -->
+    <section class="video-showcase-section">
+      <div class="container">
+        <div class="video-section-head wix-reveal">
+          <h2 class="tx-scrub">Spaces In Motion</h2>
+          <p class="tx-scrub">See how clean upholstery, light wood consoles and modular seating come together inside modern homes and reception rooms.</p>
+        </div>
+
+        <div class="video-grid-wide wix-reveal">
+          <article class="video-card">
+            <div class="video-media-box wide">
+              <video src="videos/showcase-wide-2.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Modern living room with grey sofa, armchair, and wooden console"></video>
+              <button type="button" class="video-toggle-btn js-video-toggle">Pause</button>
+            </div>
+            <div class="video-card-cap">
+              <h4>Living &amp; Lounge Installations</h4>
+              <p>Modular lounge seating and wooden console arrangements.</p>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-media-box wide">
+              <video src="videos/showcase-wide-1.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Minimal wooden side table next to grey fabric sofa"></video>
+              <button type="button" class="video-toggle-btn js-video-toggle">Pause</button>
+            </div>
+            <div class="video-card-cap">
+              <h4>Everyday Functional Comfort</h4>
+              <p>Compact utility tables paired with durable upholstered sofas.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Bottom CTA Banner ─────────────────────────────────────── -->
+    <section class="cta-band">
+      <div class="wix-reveal">
+        <h3>FURNISHING AN OFFICE, SCHOOL OR CLINIC?</h3>
+        <a href="contact.html" class="btn-white">Request Quote</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Quick View Modal for Catalogue Cards -->
+  <div class="quickview-modal" id="quickview-modal" role="dialog" aria-modal="true" aria-label="Product quick view">
+    <div class="quickview-dialog">
+      <button type="button" class="quickview-close" id="quickview-close" aria-label="Close product view">&times;</button>
+      <div class="quickview-img-wrap">
+        <img src="" alt="" id="quickview-img">
+      </div>
+      <div>
+        <div class="quickview-meta" id="quickview-meta"></div>
+        <h3 class="quickview-title" id="quickview-title"></h3>
+        <p class="quickview-desc" id="quickview-desc"></p>
+        <div class="quickview-specs">
+          <div><strong>Material &amp; Finish</strong><span id="quickview-material"></span></div>
+          <div><strong>Sizes &amp; Options</strong><span id="quickview-dimensions"></span></div>
+          <div><strong>Best Suited For</strong><span id="quickview-ideal"></span></div>
+        </div>
+        <div class="quickview-actions">
+          <a href="#" target="_blank" rel="noopener" class="btn-navy" id="quickview-wa">WhatsApp Enquiry</a>
+          <a href="contact.html" class="btn-outline-navy">Request Quote</a>
+          <a href="product-detail.html" class="btn-outline-navy" id="quickview-sofa-link" style="display:none;">All Sofa Specs &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Gallery lightbox">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous">&#8249;</button>
+    <img src="" alt="" id="lightbox-img">
+    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next">&#8250;</button>
+  </div>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
